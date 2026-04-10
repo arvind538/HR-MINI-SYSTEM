@@ -39,9 +39,3 @@ export default API;
 
 
 
-  // // ✅ Admin login check
-  //     if (form.email === "admin@gmail.com") {
-  //       res = await loginAdmin(form);
-  //     } else {
-  //       res = await loginUser(form);
-  //     }
